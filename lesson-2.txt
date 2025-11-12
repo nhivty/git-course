@@ -1,0 +1,10 @@
+Ex1:
+- git init -> khởi tạo thư mục được quản lý bởi git
+- git add <file_name> add file vào vùng staging area
+- git add . => add tất cả các file trong vùng working directory về vùng staging area
+- git commit -m “message” => tạo 1 commit có nội dung message
+
+Ex2:
+- working directory: file 2, file 3
+- Repo: file 1
+- Staging area: none
